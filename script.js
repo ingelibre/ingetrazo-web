@@ -13,7 +13,7 @@
           dlMacSub: 'Para Mac con Apple Silicon (M1 o posterior). ¿Mac con Intel? Su versión está abajo.',
           dlLinuxSub: 'Se instala con doble clic. AppImage, tar.gz y los demás sistemas, abajo.',
           thanks: '¡Gracias por descargar IngeTrazo!',
-          thanksSub: 'Es libre y lo hace una persona. Si te ahorra horas, puedes apoyarlo.',
+          thanksSub: 'Es libre y crece con la ayuda de quienes lo usan, lo prueban y contribuyen. Si te ahorra horas, apóyanos a seguir manteniéndolo.',
           thanksBtn: 'Apoyar', support: '/apoyar', close: 'Cerrar' },
     en: { locale: 'en-US', copied: 'Copied!', copy: 'Copy',
           flatpak: 'double-click installs', appimage: 'installs nothing', tarball: 'no FUSE needed',
@@ -22,7 +22,7 @@
           dlMacSub: 'For Macs with Apple Silicon (M1 or later). Intel Mac? Its version is below.',
           dlLinuxSub: 'Installs with a double-click. AppImage, tar.gz and other systems below.',
           thanks: 'Thanks for downloading IngeTrazo!',
-          thanksSub: 'It is free and made by one person. If it saves you hours, you can support it.',
+          thanksSub: 'It is free and grows with the help of everyone who uses it, tests it and contributes. If it saves you hours, help us keep it going.',
           thanksBtn: 'Support', support: '/en/apoyar', close: 'Close' },
     pt: { locale: 'pt-BR', copied: 'Copiado!', copy: 'Copiar',
           flatpak: 'clique duplo instala', appimage: 'não instala nada', tarball: 'sem FUSE',
@@ -31,7 +31,7 @@
           dlMacSub: 'Para Mac com Apple Silicon (M1 ou posterior). Mac com Intel? A versão dele está abaixo.',
           dlLinuxSub: 'Instala com clique duplo. AppImage, tar.gz e outros sistemas, abaixo.',
           thanks: 'Obrigado por baixar o IngeTrazo!',
-          thanksSub: 'É livre e feito por uma pessoa. Se ele te poupa horas, você pode apoiá-lo.',
+          thanksSub: 'É livre e cresce com a ajuda de quem o usa, testa e contribui. Se ele te poupa horas, ajude-nos a continuar mantendo-o.',
           thanksBtn: 'Apoiar', support: '/pt/apoyar', close: 'Fechar' }
   };
   var T = STRINGS[LANG] || STRINGS.es;
