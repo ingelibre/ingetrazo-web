@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1A2434">
 
-  <title>Novidades 0.6.4 e 0.6.3 · IngeTrazo</title>
+  <title>Novidades 0.6.5 e 0.6.4 · IngeTrazo</title>
 
-  <meta name="description" content="O que há de novo no IngeTrazo 0.6.4 —motor de topologia em Rust várias vezes mais rápido, componentes arrastados para a vista, componentes dinâmicos, matrizes vivas, nuvens de pontos, 360°, USD e cinco idiomas— com os quantitativos BIM da 0.6.4.1, e na 0.6.3, dedicada aos grupos e componentes.">
+  <meta name="description" content="O que há de novo no IngeTrazo 0.6.5 —Render Studio incluído como render principal, exportação .skp de volta e importação .skp mais rápida, telas sensíveis ao toque, vistas em vários monitores, cotas angulares e de raio, papéis ANSI e ARCH— e na 0.6.4, com o motor de topologia em Rust.">
 
   <link rel="canonical" href="https://ingetrazo.com/pt/novedades">
   <link rel="alternate" hreflang="es" href="https://ingetrazo.com/novedades">
@@ -16,8 +16,8 @@
   <link rel="alternate" hreflang="x-default" href="https://ingetrazo.com/novedades">
 
   <meta property="og:site_name" content="IngeTrazo">
-  <meta property="og:title" content="Novidades 0.6.4 e 0.6.3 · IngeTrazo">
-  <meta property="og:description" content="O que há de novo no IngeTrazo 0.6.4 —motor de topologia em Rust várias vezes mais rápido, componentes arrastados para a vista, componentes dinâmicos, matrizes vivas, nuvens de pontos, 360°, USD e cinco idiomas— com os quantitativos BIM da 0.6.4.1, e na 0.6.3, dedicada aos grupos e componentes.">
+  <meta property="og:title" content="Novidades 0.6.5 e 0.6.4 · IngeTrazo">
+  <meta property="og:description" content="O que há de novo no IngeTrazo 0.6.5 —Render Studio incluído como render principal, exportação .skp de volta e importação .skp mais rápida, telas sensíveis ao toque, vistas em vários monitores, cotas angulares e de raio, papéis ANSI e ARCH— e na 0.6.4, com o motor de topologia em Rust.">
   <meta property="og:image" content="https://ingetrazo.com/images/og-banner.jpg">
   <meta property="og:url" content="https://ingetrazo.com/pt/novedades">
   <meta property="og:type" content="website">
@@ -58,13 +58,13 @@
   </header>
 
   <!-- ============ NOVEDADES ============ -->
-  <!-- Generada desde el CHANGELOG (0.6.4.1) y el de la 0.6.3; las
+  <!-- Generada desde el CHANGELOG (0.6.5) y el de la 0.6.4.1; las
        notas completas y los créditos van en los releases de GitHub. -->
   <section class="section bg-light nov-page">
     <div class="container">
       <div class="section-head">
         <h2>Novidades do IngeTrazo</h2>
-        <p>O que há de novo nas duas últimas versões: a <strong>0.6.4</strong>, dedicada à velocidade do motor (com a <strong>0.6.4.1</strong> e os seus quantitativos BIM), e a <strong>0.6.3</strong>, dedicada aos grupos e componentes. As notas completas, com cada mudança e o seu autor, estão nos <a href="https://github.com/ingelibre/ingetrazo/releases" target="_blank" rel="noopener">releases do GitHub</a>.</p>
+        <p>O que há de novo nas duas últimas versões: a <strong>0.6.5</strong>, dedicada ao <code>.skp</code>, ao render, aos materiais e às pranchas, e a <strong>0.6.4</strong>, dedicada à velocidade do motor (com a <strong>0.6.4.1</strong> e os seus quantitativos BIM). As notas completas, com cada mudança e o seu autor, estão nos <a href="https://github.com/ingelibre/ingetrazo/releases" target="_blank" rel="noopener">releases do GitHub</a>.</p>
       </div>
       <p class="nov-cta nov-cta-top">
         <a class="btn btn-primary" href="/pt/#descargar">Baixar o IngeTrazo</a>
@@ -73,7 +73,68 @@
     </div>
   </section>
 
-  <section id="v064" class="section nov-release">
+  <section id="v065" class="section nov-release">
+    <div class="container">
+      <div class="section-head">
+        <h2>0.6.5 · .skp, render e pranchas</h2>
+        <p>9 de dezembro de 2026. Obrigado a todas as pessoas que contribuíram com código, testaram, relataram erros e propuseram ideias nas Discussions.</p>
+      </div>
+      <div class="ej-grid nov-grid">
+        <article class="ej-card nov-card">
+          <h3>Render Studio incluído</h3>
+          <ul class="feat-list">
+            <li><strong>Render Studio</strong>, de @moominot, vem incluído como render principal, com o nome «Render»: looks, luzes com um clique, pré-visualização ao vivo, cortes e panoramas 360°</li>
+            <li><strong>Material para o render</strong>: verniz, especular, relevo, rugosidade, metálico, opacidade e uma galeria de acabamentos prontos</li>
+            <li>Passes para retocar a imagem salvos ao lado dela, e o panorama 360° dos Estilos como céu e luz</li>
+            <li>O render rápido de sempre continua ao lado</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Arquivos .skp</h3>
+          <ul class="feat-list">
+            <li><strong>Exportar para .skp 2017 está de volta</strong>, com o openskp 1.8.0: testado com 1165 arquivos reais e 36 modelos exportados e abertos de novo</li>
+            <li><strong>Importar .skp de 2 a 4 vezes mais rápido</strong>, com um leitor em Rust</li>
+            <li>A geometria repetida (árvores com milhares de folhas, janelas com vidro) é desenhada uma só vez: um projeto de 51 MB que antes não abria agora abre</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Toque e vários monitores</h3>
+          <ul class="feat-list">
+            <li><strong>Telas sensíveis ao toque</strong>: pinçar para o zoom, dois dedos para deslocar, três para orbitar</li>
+            <li><strong>Vários monitores</strong>: qualquer vista abre na sua própria janela, para trabalhar num monitor e olhar o modelo noutro</li>
+            <li><strong>Menu circular de ferramentas</strong> opcional, nascido do concurso de interface nas Discussions</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Cotas e pranchas</h3>
+          <ul class="feat-list">
+            <li><strong>Cota angular</strong> e cotas de <strong>raio e diâmetro</strong></li>
+            <li>Papéis <strong>ANSI A–E, ARCH A–E</strong> e personalizados, escalas imperiais e escala personalizada</li>
+            <li>As novas vistas das pranchas mostram as cotas e textos do modelo</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Estilos, terreno e projetos</h3>
+          <ul class="feat-list">
+            <li>Sombras com aspecto de hachura, à mão, rabisco, contorno ou cor, e preenchimento do corte por estilo</li>
+            <li>Aba <strong>Local e terreno</strong>: localização, mapa base, terreno e levantamento num só lugar</li>
+            <li>Janela <strong>Começar um projeto</strong> com modelos prontos (Arquitetura, Construção, Urbanismo, Peças pequenas, Imperial), os seus e os recentes</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Correções e velocidade</h3>
+          <ul class="feat-list">
+            <li>Tingir a textura de um material, cerca de 60 vezes mais rápido</li>
+            <li>Um modelo muito grande aberto com o motor Rust já não fica sem memória</li>
+            <li>A inicialização tão rápida quanto na 0.6.4, com o Render Studio incluído</li>
+            <li>Textos traduzidos em 23 idiomas e uma ponte de IA mais estável</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="v064" class="section bg-light nov-release">
     <div class="container">
       <div class="section-head">
         <h2>0.6.4 · Motor mais rápido</h2>
@@ -156,102 +217,6 @@
             <li><strong>Basco, grego, macedônio, romeno e sérvio</strong></li>
             <li>Coreano revisado: as 1343 frases adicionadas desde a primeira tradução</li>
             <li><strong>macOS</strong>: miniatura do <code>.igz</code> no Finder e no Quick Look, e pinça em direção ao ponteiro</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="v063" class="section bg-light nov-release">
-    <div class="container">
-      <div class="section-head">
-        <h2>0.6.3 · Grupos e componentes</h2>
-        <p>Novembro de 2026. Mais de 30 pessoas contribuíram com código para esta versão: obrigado a todas.</p>
-      </div>
-      <!-- CAPTURA: láminas de la 0.6.3 — el compositor con el panel «Láminas» abierto (miniaturas de L-01…L-06), las pestañas de lámina arriba, una lámina con la leyenda editable y la barra de escala y el norte con su fondo sobre la ortofoto. Formato 1600 px de ancho, como laminas.jpeg. -->
-      <!-- CAPTURA: caja de sección — un edificio de dos plantas recortado por la caja de seis caras, con las asas visibles, y al lado la misma vista en una lámina. -->
-      <div class="ej-grid nov-grid">
-        <article class="ej-card nov-card">
-          <h3>Grupos e componentes</h3>
-          <ul class="feat-list">
-            <li><strong>As cópias de um componente refletem as mudanças</strong>: mover ou escalar um grupo dentro de um componente chega a todas as cópias</li>
-            <li><strong>Desenhar dentro de um conjunto</strong> chega às cópias, cada uma no seu lugar</li>
-            <li><strong>Componentes aninhados ao importar <code>.skp</code></strong>: os modelos complexos já não se fundem num só componente</li>
-            <li><strong>Minha biblioteca</strong>: suas próprias pastas de componentes, em árvore, e a árvore de componentes na barra lateral</li>
-            <li><strong>Gerenciador de escala</strong> com XYZ vinculados e pivô à escolha</li>
-            <li>Editar dentro de um grupo já não deixa a travada de ~0,4 s que vinha depois de cada edição</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Mais fluido, com o motor Rust</h3>
-          <ul class="feat-list">
-            <li><strong>Mover, Girar e Escalar não mexem no modelo enquanto você arrasta</strong>: ele muda uma só vez, ao soltar, com o mesmo desfazer e os valores digitados exatos</li>
-            <li>6.400 faces de geometria solta: de ~320–350 ms para <strong>1,3–3 ms</strong> por quadro</li>
-            <li>Escalar um grupo antigo: de 87 para <strong>1,3 ms</strong></li>
-            <li>Empurrar/Puxar uma laje com furos: de 51 para <strong>5 ms</strong> por quadro</li>
-            <li>Ajuste a linhas: de ~31 para <strong>~6 ms</strong> por movimento</li>
-            <li>Trocar de prancha com um modelo grande: de ~2 s para <strong>~0,1 s</strong></li>
-          </ul>
-          <p class="nov-note">Medido nos nossos modelos de teste; no seu computador e com o seu modelo os números serão outros.</p>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Pranchas</h3>
-          <ul class="feat-list">
-            <li><strong>Abas de pranchas</strong> que se reordenam arrastando, com desfazer</li>
-            <li><strong>Painel «Pranchas»</strong> com a miniatura de cada uma: selecionar, reordenar, renomear e excluir</li>
-            <li><strong>Legenda editável</strong>: nome e cor próprios por camada, e entradas livres</li>
-            <li><strong>Fundo</strong> para a barra de escala, o norte e a legenda, legíveis sobre uma ortofoto</li>
-            <li><strong>Índice de pranchas</strong> e navegador de pranchas</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Desenho e modelagem</h3>
-          <ul class="feat-list">
-            <li><strong>Caixa de seção</strong>: recorta o modelo com uma caixa de seis faces, na vista e nas pranchas</li>
-            <li><strong>Desenho ▸ Terreno</strong>: criar, deformar, carimbar e projetar terreno editável, inclusive a partir dos pontos topográficos de um DXF</li>
-            <li><strong>Cortar abertura</strong>: uma janela ou porta abre o seu vão na parede, mesmo que a parede seja um grupo, e o vão a acompanha ao movê-la</li>
-            <li><strong>Criar faces e Extrudar</strong>: cada contorno vira o seu próprio sólido num passo</li>
-            <li><strong>Calculadora</strong> na caixa de medidas: digite <code>=1.25*2+2.45/2</code> onde vai uma medida</li>
-            <li>Ferramenta <strong>Ponto guia</strong>, inferências que se ligam uma a uma e uma Trena que reescala o modelo</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Vista, câmera e apresentação</h3>
-          <ul class="feat-list">
-            <li><strong>Câmera a partir de foto</strong>: encontra a câmera que tirou uma foto para que o modelo coincida com ela</li>
-            <li><strong>Guias de composição</strong> e Ocultar cenas (Ctrl+E)</li>
-            <li><strong>Editor de estilos</strong> completo, degradê do horizonte, neblina e opacidade nas cores de camadas e materiais</li>
-            <li>Exportar cenas como <strong>sequência PNG</strong>, com fundo transparente opcional</li>
-            <li><strong>Trackpad</strong>: a pinça dá zoom na direção dos dedos; mouse 3D com giro da câmera, e SpaceMouse no macOS</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>BIM e IFC</h3>
-          <ul class="feat-list">
-            <li><strong>Tabela BIM</strong>: pesquisar, filtrar por classe IFC, agrupar e ver o caminho na árvore, com totais de quantitativos e volume</li>
-            <li><strong>Exportação IFC4.3 estável</strong> e pacotes de entrega verificados (o primeiro perfil, para a Turquia)</li>
-            <li><strong>IFC em coordenadas de mundo</strong>, com cabeçalho Reference View, unidades, norte do projeto e localização do terreno</li>
-            <li><strong>Aba Localização</strong> em Info do modelo, e a tabela de materiais em uso para CSV</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>IA e automação</h3>
-          <ul class="feat-list">
-            <li><strong>Ferramentas MCP com nome</strong>, sem código arbitrário e todas com desfazer</li>
-            <li><strong>Modo servidor</strong>: <code>ingetrazo --server [arquivo] [--port N]</code></li>
-            <li><strong>Sem janela</strong>: <code>ingetrazo --headless --ai-bridge --open Casa.igz</code>, com salvar e encerrar pelo MCP</li>
-            <li><strong>Salvar como JSON simples</strong> para controle de versões</li>
-            <li>Cada documento aberto é endereçado separadamente entre janelas</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Materiais, extensões, idiomas</h3>
-          <ul class="feat-list">
-            <li>Exportar e importar <strong>materiais <code>.igmat</code></strong>, «Meus materiais» e importar materiais <code>.skm</code></li>
-            <li><strong>Tingimento de textura</strong> que preserva as partes vivas e apagadas</li>
-            <li><strong>Gerenciador de extensões</strong> melhorado e biblioteca de recursos com pacotes <code>.iglib</code></li>
-            <li><strong>Turco</strong> e <strong>catalão</strong> na interface, e termos em vietnamita</li>
-            <li><strong>Windows</strong>: miniatura do <code>.igz</code> no Explorador, arquivos recentes na barra de tarefas e publicação no Winget</li>
           </ul>
         </article>
       </div>
