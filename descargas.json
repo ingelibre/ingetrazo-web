@@ -546,7 +546,7 @@
     "698408436": {
       "release": "v0.6.0",
       "nombre": "ingetrazo-setup-v0.6.0.exe",
-      "descargas": 7342
+      "descargas": 7343
     },
     "698408437": {
       "release": "v0.6.0",
@@ -781,7 +781,7 @@
     "781350367": {
       "release": "v0.6.3.1",
       "nombre": "ingetrazo_0.6.3.1_amd64.snap",
-      "descargas": 19
+      "descargas": 20
     },
     "783140763": {
       "release": "v0.6.3.2",
@@ -861,7 +861,7 @@
     "797674539": {
       "release": "v0.6.3.3",
       "nombre": "ingetrazo-setup-v0.6.3.3.exe",
-      "descargas": 2552
+      "descargas": 2553
     },
     "797674538": {
       "release": "v0.6.3.3",
@@ -951,51 +951,51 @@
     "808040859": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-linux-x86_64.tar.gz",
-      "descargas": 420
+      "descargas": 430
     },
     "808005588": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-arm64.dmg",
-      "descargas": 1384
+      "descargas": 1413
     },
     "808024430": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-macos-x86_64.dmg",
-      "descargas": 243
+      "descargas": 249
     },
     "808040866": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.AppImage",
-      "descargas": 779
+      "descargas": 798
     },
     "808015719": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.flatpak",
-      "descargas": 803
+      "descargas": 821
     },
     "808040863": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 177
+      "descargas": 179
     },
     "808004306": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-setup-v0.6.4.2.exe",
-      "descargas": 8238
+      "descargas": 8417
     },
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1784
+      "descargas": 1811
     },
     "808009725": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo_0.6.4.2_amd64.snap",
-      "descargas": 61
+      "descargas": 62
     }
   },
   "retiradas": 7203,
-  "publicadas": 143401,
-  "total": 150604,
-  "actualizado": "2026-12-08T20:29Z"
+  "publicadas": 143695,
+  "total": 150898,
+  "actualizado": "2026-12-09T05:48Z"
 }
