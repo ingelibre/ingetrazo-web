@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1A2434">
 
-  <title>Novidades 0.6.5 e 0.6.4 · IngeTrazo</title>
+  <title>Novidades 0.6.6 e 0.6.5 · IngeTrazo</title>
 
-  <meta name="description" content="O que há de novo no IngeTrazo 0.6.5 —Render Studio incluído como render principal, exportação .skp de volta e importação .skp mais rápida, telas sensíveis ao toque, vistas em vários monitores, cotas angulares e de raio, papéis ANSI e ARCH— e na 0.6.4, com o motor de topologia em Rust.">
+  <meta name="description" content="O que há de novo no IngeTrazo 0.6.6 —motor de jogos integrado com física, percurso com o engenheiro 3D e controle de jogo, dobradiças, Ao vivo com chat, pranchas híbridas, tabela BIM, conjuntos de pranchas e Preferências novas— e na 0.6.5, com o Render Studio incluído e arquivos .skp mais rápidos.">
 
   <link rel="canonical" href="https://ingetrazo.com/pt/novedades">
   <link rel="alternate" hreflang="es" href="https://ingetrazo.com/novedades">
@@ -16,8 +16,8 @@
   <link rel="alternate" hreflang="x-default" href="https://ingetrazo.com/novedades">
 
   <meta property="og:site_name" content="IngeTrazo">
-  <meta property="og:title" content="Novidades 0.6.5 e 0.6.4 · IngeTrazo">
-  <meta property="og:description" content="O que há de novo no IngeTrazo 0.6.5 —Render Studio incluído como render principal, exportação .skp de volta e importação .skp mais rápida, telas sensíveis ao toque, vistas em vários monitores, cotas angulares e de raio, papéis ANSI e ARCH— e na 0.6.4, com o motor de topologia em Rust.">
+  <meta property="og:title" content="Novidades 0.6.6 e 0.6.5 · IngeTrazo">
+  <meta property="og:description" content="O que há de novo no IngeTrazo 0.6.6 —motor de jogos integrado com física, percurso com o engenheiro 3D e controle de jogo, dobradiças, Ao vivo com chat, pranchas híbridas, tabela BIM, conjuntos de pranchas e Preferências novas— e na 0.6.5, com o Render Studio incluído e arquivos .skp mais rápidos.">
   <meta property="og:image" content="https://ingetrazo.com/images/og-banner.jpg">
   <meta property="og:url" content="https://ingetrazo.com/pt/novedades">
   <meta property="og:type" content="website">
@@ -58,13 +58,13 @@
   </header>
 
   <!-- ============ NOVEDADES ============ -->
-  <!-- Generada desde el CHANGELOG (0.6.5) y el de la 0.6.4.1; las
+  <!-- Generada desde el CHANGELOG (0.6.6) y el de la 0.6.5; las
        notas completas y los créditos van en los releases de GitHub. -->
   <section class="section bg-light nov-page">
     <div class="container">
       <div class="section-head">
         <h2>Novidades do IngeTrazo</h2>
-        <p>O que há de novo nas duas últimas versões: a <strong>0.6.5</strong>, dedicada ao <code>.skp</code>, ao render, aos materiais e às pranchas, e a <strong>0.6.4</strong>, dedicada à velocidade do motor (com a <strong>0.6.4.1</strong> e os seus quantitativos BIM). As notas completas, com cada mudança e o seu autor, estão nos <a href="https://github.com/ingelibre/ingetrazo/releases" target="_blank" rel="noopener">releases do GitHub</a>.</p>
+        <p>O que há de novo nas duas últimas versões: a <strong>0.6.6</strong>, com um motor de jogos integrado e física incluída, e a <strong>0.6.5</strong>, dedicada ao <code>.skp</code>, ao render, aos materiais e às pranchas. As notas completas, com cada mudança e o seu autor, estão nos <a href="https://github.com/ingelibre/ingetrazo/releases" target="_blank" rel="noopener">releases do GitHub</a>.</p>
       </div>
       <p class="nov-cta nov-cta-top">
         <a class="btn btn-primary" href="/pt/#descargar">Baixar o IngeTrazo</a>
@@ -73,7 +73,88 @@
     </div>
   </section>
 
-  <section id="v065" class="section nov-release">
+  <section id="v066" class="section nov-release">
+    <div class="container">
+      <div class="section-head">
+        <h2>0.6.6 · Motor de jogos e física</h2>
+        <p>18 de dezembro de 2026. Quinze pessoas contribuíram com código para esta versão, e muitas mais testaram, relataram erros e pediram melhorias: obrigado a todas.</p>
+      </div>
+      <div class="ej-grid nov-grid">
+        <article class="ej-card nov-card">
+          <h3>Motor de jogos e física</h3>
+          <ul class="feat-list">
+            <li><strong>O IngeTrazo agora tem um motor de jogos integrado, com física incluída</strong>, aberto às extensões: objetos com textura, som e controle de jogo</li>
+            <li>Peças com peso que caem, colidem, se empilham, ficam penduradas num guindaste ou são lançadas por uma explosão, com dobradiças, articulações e soldas; usa o Rapier, software livre</li>
+            <li>Dois exemplos no catálogo de extensões, com a etiqueta Gaming: <strong>Coin hunt</strong>, um jogo de moedas, e <strong>Wall demolition</strong>, um muro de 247 blocos derrubado por uma bola de demolição</li>
+            <li>O assistente de IA também a usa: pergunte se um muro ou uma estante ficaria em pé, ou deixe móveis e pedras caírem até se assentarem (para ambientar, não é um cálculo estrutural)</li>
+            <li>Ideia de @nicolasmarc</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Percurso e mecanismos</h3>
+          <ul class="feat-list">
+            <li><strong>Percorrer o modelo</strong>: o engenheiro 2D vira 3D e anda, corre, pula, sobe degraus, rampas e escadas de mão, senta no banco à sua frente e entra na água; o seu corpo é sólido</li>
+            <li>Com um <strong>controle de jogo</strong> ele se maneja como num videogame, e o controle também serve em Caminhar, em Primeira pessoa e para navegar a vista (de @salinashf)</li>
+            <li><strong>Dobradiças</strong> (ideia de @bolotov): clique direito ▸ Dobradiça transforma um grupo ou componente em porta, tampa, gaveta ou porta de correr</li>
+            <li><strong>Interagir</strong>: os componentes dinâmicos, também os de um <code>.skp</code>, fazem a sua ação com um clique, e no percurso F abre o que o engenheiro tem à frente</li>
+            <li>Nada disso muda o modelo: ao sair, tudo volta a ser como era</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Ao vivo e render</h3>
+          <ul class="feat-list">
+            <li><strong>Ao vivo</strong>, incluído: compartilhe o modelo na sua rede com um só link secreto; os convidados o veem mudar no navegador, seguem a sua câmera ou percorrem sozinhos</li>
+            <li>Um <strong>chat</strong> com os convidados, que também marcam um ponto do modelo com clique duplo; a conversa fica salva no documento</li>
+            <li><strong>Render Studio 0.35.0</strong>, de @moominot: retoque a imagem pronta sem renderizar de novo, exporte um PSD de 16 bits com camadas e baixe o Blender com um clique</li>
+            <li>O Render Studio ao vivo manda ao Blender só o que mudou: de ~35 s para ~1,6 s por mudança num modelo de 77 MB</li>
+            <li>«Altas luzes» recupera o céu, as janelas e as paredes ao sol estourados</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Pranchas</h3>
+          <ul class="feat-list">
+            <li><strong>Pranchas híbridas</strong>: a imagem com cores, texturas e sombras no fundo, e as arestas por cima como linhas vetoriais, nítidas no PDF em qualquer zoom</li>
+            <li><strong>Tabela BIM</strong> com os objetos do modelo, suas propriedades, subtotais e desenhos de cada um, para quadros de portas e janelas, e campos como <code>{bim:IfcWindow.count}</code> em qualquer texto</li>
+            <li><strong>Conjuntos de pranchas</strong> com nome para imprimir ou exportar separadamente, títulos de vista com a sua pasta, e o PDF de todas as pranchas com links a partir do índice</li>
+            <li>A roda do mouse faz zoom nas pranchas, como no modelo</li>
+            <li>De @BastelBaus</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Interface e navegação</h3>
+          <ul class="feat-list">
+            <li><strong>Preferências novas</strong>: por categorias, com uma busca de ajustes e cada mudança aplicada na hora</li>
+            <li><strong>Menus mais curtos</strong>: o que você usa todo dia no topo e o resto em submenus; os atalhos e as barras não mudam</li>
+            <li><strong>Vista anterior e Vista seguinte</strong> (Alt+← e Alt+→)</li>
+            <li>Arrastar com o botão direito move a câmera, Informações da entidade oculta, bloqueia e decide as sombras, e os objetos bloqueados podem ser selecionados (de @davidsmavrov-debug)</li>
+            <li>No Mac, dois dedos no trackpad deslocam a vista (de @sebaapg1)</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Modelagem e arquivos</h3>
+          <ul class="feat-list">
+            <li><strong>As janelas e portas de um <code>.skp</code> abrem a sua abertura ao importar</strong>, também dentro de grupos</li>
+            <li>Cortar abertura em paredes de camadas, com profundidade e contorno, e criar grupos e componentes dentro de um aberto (de @moominot)</li>
+            <li>Nuvens de pontos que se movem, giram e escalam, e arquivos <code>.copc.laz</code> vinculados (de @FG-RVT)</li>
+            <li>IFC com cortes e cenas como desenhos (de @renancadastros01-gif), DXF nas unidades do documento (de @pkoska) e STL só do que está selecionado (de @SteBuTOS)</li>
+            <li><strong>Linux ARM64</strong>: AppImage, tar.gz e Flatpak (de @flaviomartil)</li>
+          </ul>
+        </article>
+        <article class="ej-card nov-card">
+          <h3>Correções e velocidade</h3>
+          <ul class="feat-list">
+            <li>Explodir muitos grupos de uma vez: 1000 caixas passam de ~34 s para 0,35 s</li>
+            <li>Empurrar/Puxar mais confiável com anéis, poços e curvas de nível, e círculos de muitos lados que mantêm a sua face</li>
+            <li>A vírgula e o ponto valem como decimal em todos os campos numéricos</li>
+            <li>Abrir um arquivo de uma pasta na nuvem ou de rede que não responde já não congela o IngeTrazo</li>
+            <li>Leitor de <code>.skp</code> OpenSKP 1.9.0, com as imagens dos materiais e do modelo no seu lugar (de @ultracat)</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="v065" class="section bg-light nov-release">
     <div class="container">
       <div class="section-head">
         <h2>0.6.5 · .skp, render e pranchas</h2>
@@ -128,95 +209,6 @@
             <li>Um modelo muito grande aberto com o motor Rust já não fica sem memória</li>
             <li>A inicialização tão rápida quanto na 0.6.4, com o Render Studio incluído</li>
             <li>Textos traduzidos em 23 idiomas e uma ponte de IA mais estável</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="v064" class="section bg-light nov-release">
-    <div class="container">
-      <div class="section-head">
-        <h2>0.6.4 · Motor mais rápido</h2>
-        <p>29 de novembro de 2026. Mais de 70 contribuições da comunidade: obrigado a todas as pessoas que as fizeram.</p>
-      </div>
-      <div class="ej-grid nov-grid">
-        <article class="ej-card nov-card">
-          <h3>Motor mais rápido, com Rust</h3>
-          <ul class="feat-list">
-            <li>As operações mais pesadas do motor de topologia passam para Rust, com resultado <strong>idêntico</strong> ao do motor Python</li>
-            <li>Uma linha sobre uma grade de 900 faces: de 5,4 para <strong>0,4 s</strong></li>
-            <li>Um círculo sobre a tampa de um modelo de 10 000 faces: de 19 s para <strong>~1 s</strong></li>
-            <li>Um círculo sobre uma placa com 400 furos: de 6 para <strong>0,3 s</strong></li>
-            <li>Empurrar sobre um terreno de 25 800 triângulos: de ~6 para <strong>~1,5 s</strong></li>
-            <li>Selecionar, ocultar e pintar junto a componentes pesados, sem pausas</li>
-          </ul>
-          <p class="nov-note">Medido no Linux com os nossos modelos de teste; no seu computador e com o seu modelo os números serão outros.</p>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Grupos e componentes</h3>
-          <ul class="feat-list">
-            <li><strong>Arrastar componentes para a vista</strong> a partir da árvore, Minha biblioteca e «No modelo»</li>
-            <li><strong>Componentes dinâmicos</strong> com atributos e fórmulas</li>
-            <li><strong>Matrizes vivas</strong>: o número de cópias e a distância ou o ângulo mudam depois</li>
-            <li><strong>Nome da definição</strong> separado do nome de cada cópia</li>
-            <li><strong>A biblioteca offline</strong>: os 1510 modelos, cerca de 185 MB, em segundo plano</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Desenho e modelagem</h3>
-          <ul class="feat-list">
-            <li><strong>Nuvens de pontos</strong> LAS, PLY e XYZ, com ajuste aos seus pontos</li>
-            <li><strong>Seleção por laço</strong> e <strong>grade de desenho</strong> com Ajustar à grade</li>
-            <li><strong>Suavizar arestas por ângulo</strong> e <strong>Soldar arestas</strong></li>
-            <li>Variáveis do modelo nos cálculos, por exemplo <code>=largura/2</code></li>
-            <li>Informações da entidade: raio de curvas e círculos, materiais de face e de grupo, e Suave, Oculto e Bloqueado</li>
-            <li>Tipos de linha próprios nas camadas e caixa de corte mais cômoda</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Vista e apresentação</h3>
-          <ul class="feat-list">
-            <li><strong>Imagem 360°</strong> de 2K a 8K</li>
-            <li><strong>Fundo panorâmico 360°</strong> (JPG, PNG ou HDR) com rotação e exposição</li>
-            <li>Sombras suaves do sol, Estilos como aba lateral</li>
-            <li>Ícones nítidos em 4K, com cor e espessura de linha à escolha</li>
-            <li>O chão chega ao horizonte, sem faixa branca sob o céu</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Importar, exportar e relatórios</h3>
-          <ul class="feat-list">
-            <li><strong>Exportação USD</strong> (<code>.usdz</code> / <code>.usda</code>) com grupos, componentes e materiais</li>
-            <li><strong>Relatório do modelo</strong>: áreas, volumes e contagens por camada, material e componente, em CSV</li>
-            <li><code>.skp</code>: pastas e cores de etiquetas, opacidade, objetos ocultos e camadas das arestas</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>BIM e IFC</h3>
-          <ul class="feat-list">
-            <li><strong>0.6.4.1 · Quantitativos confiáveis</strong>: uma parede é medida por um lado ou pelo seu eixo, uma laje inteira mesmo dividida por linhas, e vigas, guarda-corpos e estacas ao longo do próprio eixo</li>
-            <li>Uma forma sem medida confiável mostra «—» em vez de um número errado. São os quantitativos que o IngePresupuestos lê</li>
-            <li><strong>Pavimentos IFC</strong>: um pavimento do edifício por cada pavimento que as etiquetas nomeiam</li>
-            <li><strong>Estado dos elementos</strong>: novo, existente ou a demolir</li>
-            <li>Classes IFC com o nome traduzido no painel BIM</li>
-          </ul>
-          <p class="nov-note">Continuamos melhorando a integração com o <a href="https://ingepresupuestos.com" target="_blank" rel="noopener">IngePresupuestos</a>: o modelo do IngeTrazo, com as suas etiquetas BIM, dá os quantitativos do orçamento sem medir de novo à mão.</p>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>IA e automação</h3>
-          <ul class="feat-list">
-            <li><code>get_takeoff</code>: o quantitativo dos objetos BIM em JSON, com os mesmos GlobalId e quantidades do IFC</li>
-            <li>Desfazer o que um script mudou em pranchas, cenas e camadas</li>
-            <li>MCP em inglês, <code>--no_mcp_python</code> e tempo de espera configurável</li>
-          </ul>
-        </article>
-        <article class="ej-card nov-card">
-          <h3>Idiomas e plataformas</h3>
-          <ul class="feat-list">
-            <li><strong>Basco, grego, macedônio, romeno e sérvio</strong></li>
-            <li>Coreano revisado: as 1343 frases adicionadas desde a primeira tradução</li>
-            <li><strong>macOS</strong>: miniatura do <code>.igz</code> no Finder e no Quick Look, e pinça em direção ao ponteiro</li>
           </ul>
         </article>
       </div>
