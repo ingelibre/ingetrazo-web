@@ -137,16 +137,16 @@
           updateCard('dl-mac', 'Apple Silicon · macOS', a, null, null, null);
         } else if (/-macos-x86_64\.dmg$/.test(a.name)) {
           updateCard('dl-mac-intel', 'Intel · macOS', a, null, null, null);
-        } else if (/\.flatpak$/.test(a.name)) {
+        } else if (/-x86_64\.flatpak$/.test(a.name)) {
           // Solo la tarjeta (enlace y peso). El bloque de comandos NO se
           // toca: instala desde el repositorio, que es lo que hace que
           // `flatpak update` funcione, y no depende de cada release.
           updateCard('dl-flatpak', T.flatpak, a, null, null, null);
-        } else if (/\.AppImage$/.test(a.name)) {
+        } else if (/-x86_64\.AppImage$/.test(a.name)) {
           updateCard('dl-appimage', T.appimage, a, 'dl-code-appimage',
             'chmod +x ' + a.name + '\n./' + a.name,
             'chmod +x ' + a.name + ' && ./' + a.name);
-        } else if (/\.tar\.gz$/.test(a.name)) {
+        } else if (/-linux-x86_64\.tar\.gz$/.test(a.name)) {
           var dir = a.name.replace(/-linux-[^-]+\.tar\.gz$/, '');
           updateCard('dl-tarball', T.tarball, a, 'dl-code-tarball',
             'tar -xzf ' + a.name + '\n' + dir + '/ingetrazo',

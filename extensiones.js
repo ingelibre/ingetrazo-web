@@ -26,7 +26,8 @@
         terrain: 'Terreno', drawing: 'Dibujo', analysis: 'Análisis',
         'import-export': 'Importar/exportar', rendering: 'Render',
         fabrication: 'Fabricación', productivity: 'Productividad',
-        education: 'Educación', other: 'Otras',
+        education: 'Educación', gaming: 'Juegos', physics: 'Física',
+        other: 'Otras',
       },
     },
     en: {
@@ -42,7 +43,8 @@
         terrain: 'Terrain', drawing: 'Drawing', analysis: 'Analysis',
         'import-export': 'Import/export', rendering: 'Rendering',
         fabrication: 'Fabrication', productivity: 'Productivity',
-        education: 'Education', other: 'Other',
+        education: 'Education', gaming: 'Gaming', physics: 'Physics',
+        other: 'Other',
       },
     },
     pt: {
@@ -58,7 +60,8 @@
         terrain: 'Terreno', drawing: 'Desenho', analysis: 'Análise',
         'import-export': 'Importar/exportar', rendering: 'Renderização',
         fabrication: 'Fabricação', productivity: 'Produtividade',
-        education: 'Educação', other: 'Outras',
+        education: 'Educação', gaming: 'Jogos', physics: 'Física',
+        other: 'Outras',
       },
     },
   };

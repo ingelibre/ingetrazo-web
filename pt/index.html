@@ -51,7 +51,7 @@
     "applicationCategory": "DesignApplication",
     "description": "Modelador 3D livre para arquitetura, engenharia civil e design 3D, com modelagem por empurrar/puxar que parece desenhar à mão e uma camada BIM opcional em desenvolvimento (classificação e exportação IFC). Inclui biblioteca de 1510 componentes e 427 texturas em tamanho real com as 213 cores RAL Classic, composição de pranchas com desenhos em escala exata e exportação para PDF, terreno de satélite em 3D, levantamentos fotogramétricos com drone, perfis longitudinais; abre arquivos .skp de todas as versões, e importa e exporta .dae, .obj, glTF e STL. Pode ser comandado por assistentes de IA via MCP, inclusive sem janela para automatizar. Código aberto sob GPL-3.0.",
     "url": "https://ingetrazo.com/pt/",
-    "softwareVersion": "0.6.5.1",
+    "softwareVersion": "0.6.6",
     "downloadUrl": "https://github.com/ingelibre/ingetrazo/releases/latest",
     "screenshot": "https://ingetrazo.com/images/screenshots/principal.jpeg",
     "image": "https://ingetrazo.com/images/logo.png",
@@ -172,7 +172,7 @@
 
   <!-- ============ AVISO DE NUEVA VERSIÓN ============ -->
   <div class="announce" id="announce">
-    <p><strong>Novo:</strong> IngeTrazo <span id="announce-version">v0.6.5.1</span> já disponível — <a href="/pt/novedades">veja as novidades →</a></p>
+    <p><strong>Novo:</strong> IngeTrazo <span id="announce-version">v0.6.6</span> já disponível — <a href="/pt/novedades">veja as novidades →</a></p>
     <button type="button" class="announce-close" aria-label="Fechar aviso">×</button>
   </div>
 
@@ -664,7 +664,7 @@ class Ola(Tool):
   <section id="descargar" class="download-section">
     <div class="container">
       <h2>Baixe o IngeTrazo</h2>
-      <p class="download-sub">Versão <span id="dl-version">0.6.5.1</span> — <span id="dl-date">dezembro de 2026</span>.</p>
+      <p class="download-sub">Versão <span id="dl-version">0.6.6</span> — <span id="dl-date">dezembro de 2026</span>.</p>
       <div class="dl-primary" id="dl-primary" hidden>
         <a class="btn btn-primary btn-lg" id="dl-primary-btn" href="#descargar"></a>
         <p class="dl-primary-sub" id="dl-primary-sub"></p>
@@ -691,7 +691,7 @@ class Ola(Tool):
         <div class="dl-divider"></div>
 
         <div class="dl-group">
-          <span class="dl-group-label">Linux · x86_64</span>
+          <span class="dl-group-label">Linux · x86_64 · ARM64</span>
           <div class="dl-group-cards">
             <a class="dl-card dl-card-compact" id="dl-flatpak" href="https://github.com/ingelibre/ingetrazo/releases/latest" target="_blank" rel="noopener">
               <svg width="26" height="26" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0 1 3.5v9L8 16l7-3.5v-9L8 0zm0 1.7 5 2.5-5 2.5-5-2.5 5-2.5zM2.5 5.6l4.75 2.4v5.9L2.5 11.5V5.6zm11 0v5.9l-4.75 2.4V8L13.5 5.6z"/></svg>
@@ -732,21 +732,21 @@ flatpak run com.ingetrazo.IngeTrazo</code>
             <div class="dl-panel" role="tabpanel" data-panel="appimage" hidden>
               <p>Não instala nada: dê permissão de execução e abra (ou clique duas vezes no seu gerenciador de arquivos).</p>
               <div class="dl-code" id="dl-code-appimage">
-                <code>chmod +x IngeTrazo-0.6.5.1-x86_64.AppImage
-./IngeTrazo-0.6.5.1-x86_64.AppImage</code>
-                <button class="dl-code-copy" type="button" data-copy="chmod +x IngeTrazo-0.6.5.1-x86_64.AppImage && ./IngeTrazo-0.6.5.1-x86_64.AppImage">Copiar</button>
+                <code>chmod +x IngeTrazo-0.6.6-x86_64.AppImage
+./IngeTrazo-0.6.6-x86_64.AppImage</code>
+                <button class="dl-code-copy" type="button" data-copy="chmod +x IngeTrazo-0.6.6-x86_64.AppImage && ./IngeTrazo-0.6.6-x86_64.AppImage">Copiar</button>
               </div>
-              <p class="dl-panel-small">Precisa de FUSE, que quase todas as distros trazem. Se a sua não traz, use o tar.gz.</p>
+              <p class="dl-panel-small">Precisa de FUSE, que quase todas as distros trazem. Se a sua não traz, use o tar.gz. Em ARM64 (aarch64) é o <code>IngeTrazo-0.6.6-aarch64.AppImage</code>, para Ubuntu 24.04 ou posterior.</p>
             </div>
 
             <div class="dl-panel" role="tabpanel" data-panel="tarball" hidden>
               <p>Para distros sem FUSE, ou para instalar em <code>/opt</code>: descompacte e execute.</p>
               <div class="dl-code" id="dl-code-tarball">
-                <code>tar -xzf IngeTrazo-0.6.5.1-linux-x86_64.tar.gz
-IngeTrazo-0.6.5.1/ingetrazo</code>
-                <button class="dl-code-copy" type="button" data-copy="tar -xzf IngeTrazo-0.6.5.1-linux-x86_64.tar.gz && IngeTrazo-0.6.5.1/ingetrazo">Copiar</button>
+                <code>tar -xzf IngeTrazo-0.6.6-linux-x86_64.tar.gz
+IngeTrazo-0.6.6/ingetrazo</code>
+                <button class="dl-code-copy" type="button" data-copy="tar -xzf IngeTrazo-0.6.6-linux-x86_64.tar.gz && IngeTrazo-0.6.6/ingetrazo">Copiar</button>
               </div>
-              <p class="dl-panel-small">Traz o mesmo que o AppImage: Python, Qt e o leitor de .skp vão dentro.</p>
+              <p class="dl-panel-small">Traz o mesmo que o AppImage: Python, Qt e o leitor de .skp vão dentro. Em ARM64 (aarch64) é o <code>IngeTrazo-0.6.6-linux-aarch64.tar.gz</code>.</p>
             </div>
 
             <p class="dl-howto-foot" hidden>Os três rodam no Ubuntu 22.04 ou posterior. Se algo falhar, execute-o com a opção <code>--check</code> e ele diz o que está faltando (por exemplo <code>flatpak run com.ingetrazo.IngeTrazo --check</code> ou <code>./IngeTrazo-*-x86_64.AppImage --check</code>).</p>
