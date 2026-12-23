@@ -261,7 +261,7 @@
     "601648219": {
       "release": "v0.5.7",
       "nombre": "ingetrazo-setup-v0.5.7.exe",
-      "descargas": 12980
+      "descargas": 12981
     },
     "601648216": {
       "release": "v0.5.7",
@@ -321,7 +321,7 @@
     "635297056": {
       "release": "v0.5.8",
       "nombre": "ingetrazo-setup-v0.5.8.exe",
-      "descargas": 9910
+      "descargas": 9911
     },
     "635297247": {
       "release": "v0.5.8",
@@ -491,7 +491,7 @@
     "683547928": {
       "release": "v0.5.11",
       "nombre": "IngeTrazo-0.5.11-x86_64.flatpak",
-      "descargas": 674
+      "descargas": 675
     },
     "683590923": {
       "release": "v0.5.11",
@@ -681,7 +681,7 @@
     "749621122": {
       "release": "v0.6.2.1",
       "nombre": "ingetrazo-setup-v0.6.2.1.exe",
-      "descargas": 7892
+      "descargas": 7893
     },
     "749621126": {
       "release": "v0.6.2.1",
@@ -771,7 +771,7 @@
     "781330379": {
       "release": "v0.6.3.1",
       "nombre": "ingetrazo-setup-v0.6.3.1.exe",
-      "descargas": 752
+      "descargas": 753
     },
     "781330384": {
       "release": "v0.6.3.1",
@@ -951,7 +951,7 @@
     "808040859": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-linux-x86_64.tar.gz",
-      "descargas": 483
+      "descargas": 485
     },
     "808005588": {
       "release": "v0.6.4.2",
@@ -966,7 +966,7 @@
     "808040866": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-x86_64.AppImage",
-      "descargas": 853
+      "descargas": 855
     },
     "808015719": {
       "release": "v0.6.4.2",
@@ -981,12 +981,12 @@
     "808004306": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-setup-v0.6.4.2.exe",
-      "descargas": 8979
+      "descargas": 8980
     },
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2090
+      "descargas": 2091
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1056,7 +1056,7 @@
     "857949439": {
       "release": "v0.6.5",
       "nombre": "IngeTrazo-0.6.5-x86_64.AppImage",
-      "descargas": 23
+      "descargas": 25
     },
     "857842222": {
       "release": "v0.6.5",
@@ -1086,66 +1086,66 @@
     "901939229": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.AppImage",
-      "descargas": 131
+      "descargas": 138
     },
     "901756880": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.flatpak",
-      "descargas": 48
+      "descargas": 50
     },
     "901939236": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-aarch64.tar.gz",
-      "descargas": 29
+      "descargas": 30
     },
     "901915813": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-x86_64.tar.gz",
-      "descargas": 197
+      "descargas": 206
     },
     "902123413": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-arm64.dmg",
-      "descargas": 625
+      "descargas": 662
     },
     "901757826": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-x86_64.dmg",
-      "descargas": 142
+      "descargas": 149
     },
     "901915808": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.AppImage",
-      "descargas": 488
+      "descargas": 505
     },
     "901874007": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.flatpak",
-      "descargas": 422
+      "descargas": 449
     },
     "901916374": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 119
+      "descargas": 123
     },
     "901694558": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-setup-v0.6.6.exe",
-      "descargas": 4106
+      "descargas": 4359
     },
     "901694553": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 948
+      "descargas": 1009
     },
     "901699517": {
       "release": "v0.6.6",
       "nombre": "ingetrazo_0.6.6_amd64.snap",
-      "descargas": 27
+      "descargas": 28
     }
   },
   "retiradas": 7203,
-  "publicadas": 165122,
-  "total": 172325,
-  "actualizado": "2026-12-23T10:04Z"
+  "publicadas": 165561,
+  "total": 172764,
+  "actualizado": "2026-12-23T17:19Z"
 }
