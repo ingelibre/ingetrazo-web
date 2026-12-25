@@ -951,7 +951,7 @@
     "808040859": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-0.6.4.2-linux-x86_64.tar.gz",
-      "descargas": 488
+      "descargas": 489
     },
     "808005588": {
       "release": "v0.6.4.2",
@@ -986,7 +986,7 @@
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2099
+      "descargas": 2111
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1086,12 +1086,12 @@
     "901939229": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.AppImage",
-      "descargas": 164
+      "descargas": 165
     },
     "901756880": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.flatpak",
-      "descargas": 53
+      "descargas": 54
     },
     "901939236": {
       "release": "v0.6.6",
@@ -1101,27 +1101,27 @@
     "901915813": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-x86_64.tar.gz",
-      "descargas": 232
+      "descargas": 237
     },
     "902123413": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-arm64.dmg",
-      "descargas": 790
+      "descargas": 796
     },
     "901757826": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-x86_64.dmg",
-      "descargas": 165
+      "descargas": 167
     },
     "901915808": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.AppImage",
-      "descargas": 576
+      "descargas": 580
     },
     "901874007": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.flatpak",
-      "descargas": 544
+      "descargas": 549
     },
     "901916374": {
       "release": "v0.6.6",
@@ -1131,12 +1131,12 @@
     "901694558": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-setup-v0.6.6.exe",
-      "descargas": 4960
+      "descargas": 5004
     },
     "901694553": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1127
+      "descargas": 1131
     },
     "901699517": {
       "release": "v0.6.6",
@@ -1145,7 +1145,7 @@
     }
   },
   "retiradas": 7203,
-  "publicadas": 166706,
-  "total": 173909,
-  "actualizado": "2026-12-24T22:57Z"
+  "publicadas": 166791,
+  "total": 173994,
+  "actualizado": "2026-12-25T03:09Z"
 }
