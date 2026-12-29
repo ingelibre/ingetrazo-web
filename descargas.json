@@ -821,12 +821,12 @@
     "783104629": {
       "release": "v0.6.3.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1323
+      "descargas": 1325
     },
     "783102402": {
       "release": "v0.6.3.2",
       "nombre": "ingetrazo_0.6.3.2_amd64.snap",
-      "descargas": 43
+      "descargas": 44
     },
     "797971570": {
       "release": "v0.6.3.3",
@@ -861,7 +861,7 @@
     "797674539": {
       "release": "v0.6.3.3",
       "nombre": "ingetrazo-setup-v0.6.3.3.exe",
-      "descargas": 2604
+      "descargas": 2605
     },
     "797674538": {
       "release": "v0.6.3.3",
@@ -976,17 +976,17 @@
     "808040863": {
       "release": "v0.6.4.2",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 196
+      "descargas": 197
     },
     "808004306": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-setup-v0.6.4.2.exe",
-      "descargas": 8993
+      "descargas": 8995
     },
     "808004314": {
       "release": "v0.6.4.2",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 2160
+      "descargas": 2175
     },
     "808009725": {
       "release": "v0.6.4.2",
@@ -1006,7 +1006,7 @@
     "858166307": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-0.6.5.1-macos-x86_64.dmg",
-      "descargas": 279
+      "descargas": 280
     },
     "858284222": {
       "release": "v0.6.5.1",
@@ -1021,7 +1021,7 @@
     "858284669": {
       "release": "v0.6.5.1",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 169
+      "descargas": 170
     },
     "858157448": {
       "release": "v0.6.5.1",
@@ -1066,7 +1066,7 @@
     "857949927": {
       "release": "v0.6.5",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 15
+      "descargas": 16
     },
     "857835622": {
       "release": "v0.6.5",
@@ -1086,66 +1086,66 @@
     "901939229": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.AppImage",
-      "descargas": 231
+      "descargas": 234
     },
     "901756880": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-aarch64.flatpak",
-      "descargas": 75
+      "descargas": 76
     },
     "901939236": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-aarch64.tar.gz",
-      "descargas": 67
+      "descargas": 68
     },
     "901915813": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-linux-x86_64.tar.gz",
-      "descargas": 411
+      "descargas": 418
     },
     "902123413": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-arm64.dmg",
-      "descargas": 1188
+      "descargas": 1207
     },
     "901757826": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-macos-x86_64.dmg",
-      "descargas": 247
+      "descargas": 253
     },
     "901915808": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.AppImage",
-      "descargas": 813
+      "descargas": 821
     },
     "901874007": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-0.6.6-x86_64.flatpak",
-      "descargas": 824
+      "descargas": 840
     },
     "901916374": {
       "release": "v0.6.6",
       "nombre": "IngeTrazo-ejemplos.zip",
-      "descargas": 196
+      "descargas": 201
     },
     "901694558": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-setup-v0.6.6.exe",
-      "descargas": 7105
+      "descargas": 7258
     },
     "901694553": {
       "release": "v0.6.6",
       "nombre": "ingetrazo-windows.zip",
-      "descargas": 1637
+      "descargas": 1661
     },
     "901699517": {
       "release": "v0.6.6",
       "nombre": "ingetrazo_0.6.6_amd64.snap",
-      "descargas": 43
+      "descargas": 44
     }
   },
   "retiradas": 7203,
-  "publicadas": 171036,
-  "total": 178239,
-  "actualizado": "2026-12-29T18:03Z"
+  "publicadas": 171305,
+  "total": 178508,
+  "actualizado": "2026-12-29T23:40Z"
 }
